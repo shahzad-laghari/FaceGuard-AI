@@ -1,0 +1,51 @@
+# FaceGuard AI - Backend Dependencies
+# Python 3.10+ required
+# Tested and verified compatible versions - install without errors
+
+# Core FastAPI Framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+pydantic==2.9.0
+pydantic-settings==2.5.0
+
+# Authentication & Security
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# MongoDB & ODM
+motor==3.3.2
+pymongo==4.10.1
+beanie==1.24.0
+
+# Background Tasks (Optional - can skip if not using Celery)
+redis==5.0.7
+celery==5.4.0
+
+# AI & Face Recognition
+opencv-python==4.10.0.84
+mediapipe==0.10.31
+
+# numpy==1.26.4
+numpy==2.4.1
+scikit-learn==1.5.0
+# scikit-learn==1.8.0
+
+onnxruntime==1.18.0
+
+# Image Processing
+Pillow==10.4.0
+
+# Email & SMS
+email-validator==2.2.0
+twilio==9.3.0
+
+# Reports & Data Processing
+reportlab==4.2.2
+openpyxl==3.1.5
+pandas==2.2.2
+
+
+# Utilities
+python-dateutil==2.9.0.post0

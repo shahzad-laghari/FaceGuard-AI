@@ -1,0 +1,29 @@
+# Heavy Dependency Folders (Is se project light rahega)
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Passwords & Secret Keys
+.env
+
+# Heavy Files (GitHub 100MB limit error se bachne ke liye)
+*.zip
+*.pdf
+uploads/
+
+# Model Weight Files
+*.onnx
+*.pth
+*.h5
+
+# IDE Settings
+.vscode/
+.idea/
+
+node_modules/
+venv/
+uploads/
+.env
+*.zip
+*.pdf
